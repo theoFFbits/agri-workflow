@@ -1,0 +1,11 @@
+streamlit
+streamlit-folium
+folium
+geemap
+earthengine-api
+pandas
+requests
+yfinance
+matplotlib
+shapely
+google-api-python-client
